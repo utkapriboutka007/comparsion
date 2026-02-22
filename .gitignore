@@ -1,4 +1,8 @@
 # Byte-compiled / optimized / DLL files
+.idea/
+data/
+my_model/
+
 __pycache__/
 *.py[cod]
 *$py.class
